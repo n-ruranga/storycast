@@ -8,8 +8,8 @@ A responsive, accessible multimedia storytelling microsite built with **HTML5**,
 |-------------|------|
 | **Figma mockups (hi-fi)** | [Formative I — Figma Mockup Design](https://www.figma.com/design/B6GgHfXN0E5Gt0pQHxhTmV/Formative-I---Figma-Mockup-Design?node-id=137-64) |
 | **GitHub repository** | [github.com/n-ruranga/storycast](https://github.com/n-ruranga/storycast) |
-| **Live site** | [n-ruranga.github.io/storycast](https://n-ruranga.github.io/storycast/) *(after GitHub Pages is enabled)* |
-| **Research PDF** | [`documentation/`](documentation/) *(includes Figma link)* |
+| **Live site** | [n-ruranga.github.io/storycast](https://n-ruranga.github.io/storycast/) |
+| **Research PDF** | [`documentation/StoryCast Research.pdf`](documentation/StoryCast%20Research.pdf) |
 | **Documentation PDF** | [`documentation/StoryCast Documentation.pdf`](documentation/StoryCast%20Documentation.pdf) |
 | **Sitemap PDF** | [`documentation/Story_cast_sitemap.pdf`](documentation/Story_cast_sitemap.pdf) |
 
@@ -164,14 +164,14 @@ Featured story: **Ubuntu: Community Beyond Borders**
 
 ## Deploy (GitHub Pages)
 
-1. Push repo to [github.com/n-ruranga/storycast](https://github.com/n-ruranga/storycast).
-2. **Settings → Pages →** deploy from `main` branch, root folder.
-3. Submit `https://n-ruranga.github.io/storycast/` as the assignment URL.
+Site is live at **https://n-ruranga.github.io/storycast/**
+
+Settings used: **Deploy from a branch** → `main` → `/ (root)`.
+
+To redeploy after changes: commit and push to `main` — GitHub Pages rebuilds automatically (usually 1–3 minutes).
 
 ---
 
 ## Author
 
-Advanced Web Development — ALU BSE · 2026
-
-**License:** Educational project.
+Jabes - Advanced Web Development — ALU BSE · 2026
