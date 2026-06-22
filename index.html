@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="StoryCast: Voices of Africa — Discover inspiring African stories through accessible audio, video, and written narratives.">
+  <title>StoryCast: Voices of Africa — Stories That Connect Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-grid">
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-header__logo" aria-label="StoryCast: Voices of Africa — Home">
+        <span class="site-header__logo-text">
+          <span class="logo-wordmark"><span class="logo-wordmark__story">Story</span><span class="logo-wordmark__cast">Cast</span></span>
+          <span class="site-header__logo-tagline">Voices of Africa</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <div class="site-nav__overlay" aria-hidden="true"></div>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <button class="site-nav__close" type="button" aria-label="Close navigation menu">&times;</button>
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link is-active" aria-current="page">Home</a></li>
+          <li><a href="story/ubuntu.html" class="site-nav__link">Stories</a></li>
+          <li><a href="about.html" class="site-nav__link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <figure class="hero__figure">
+        <img class="hero__background" src="assets/images/hero-home.jpg" alt="Community members gathered for outdoor storytelling in an African setting" width="1200" height="700">
+        <figcaption class="sr-only">Hero image — African community storytelling gathering</figcaption>
+      </figure>
+      <div class="container hero__content fade-in">
+        <h1 id="hero-heading" class="hero__title">Stories That Connect Us</h1>
+        <p class="hero__subtitle">
+          Discover inspiring African stories through audio, video, and accessible storytelling experiences designed for everyone.
+        </p>
+        <div class="hero__actions">
+          <a href="story/ubuntu.html" class="btn btn--accent btn--lg">Explore Stories</a>
+          <a href="about.html#accessibility" class="btn btn--ghost btn--lg">Our Accessibility Commitment</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Stories -->
+    <section class="section featured-stories" aria-labelledby="featured-heading">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="featured-heading" class="section__title">Featured Stories</h2>
+          <p class="section__subtitle">Editorial narratives celebrating African voices, culture, and innovation.</p>
+        </header>
+
+        <div class="stories-grid">
+          <article class="story-card-container fade-in">
+            <div class="story-card">
+              <div class="story-card__media">
+                <figure>
+                  <a href="story/ubuntu.html" tabindex="-1" aria-hidden="true">
+                    <img src="assets/images/story-ubuntu.jpg" alt="Speaker presenting on Ubuntu philosophy at a TED-style event" width="800" height="500" loading="lazy">
+                  </a>
+                  <figcaption class="sr-only">Ubuntu: Community Beyond Borders</figcaption>
+                </figure>
+              </div>
+              <div class="story-card__body">
+                <span class="story-card__category">Philosophy</span>
+                <h3 class="story-card__title">
+                  <a href="story/ubuntu.html">Ubuntu: Community Beyond Borders</a>
+                </h3>
+                <p class="story-card__excerpt">A Nigerian speaker discovers Ubuntu through ants and palm oil — a talk on shared humanity, trust, and going far together.</p>
+                <div class="story-card__meta">
+                  <span>9 min watch</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Video + Transcript</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card-container fade-in">
+            <div class="story-card">
+              <div class="story-card__media">
+                <figure>
+                  <img src="assets/images/story-kigali.jpg" alt="View of Kigali hills and cityscape in Rwanda" width="800" height="500" loading="lazy">
+                  <figcaption class="sr-only">Voices of Kigali — coming soon</figcaption>
+                </figure>
+              </div>
+              <div class="story-card__body">
+                <span class="story-card__category">Culture</span>
+                <h3 class="story-card__title">
+                  <a href="#" aria-describedby="kigali-coming-soon">Voices of Kigali: Preserving Culture Through Stories</a>
+                </h3>
+                <p id="kigali-coming-soon" class="story-card__excerpt">How storytellers in Rwanda are documenting oral traditions and keeping cultural memory alive for new generations.</p>
+                <div class="story-card__meta">
+                  <span>7 min read</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Coming soon</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card-container fade-in">
+            <div class="story-card">
+              <div class="story-card__media">
+                <figure>
+                  <img src="assets/images/story-farmers.jpg" alt="Young African farmer using technology in an agricultural field" width="800" height="500" loading="lazy">
+                  <figcaption class="sr-only">Future Farmers — coming soon</figcaption>
+                </figure>
+              </div>
+              <div class="story-card__body">
+                <span class="story-card__category">Innovation</span>
+                <h3 class="story-card__title">
+                  <a href="#" aria-describedby="farmers-coming-soon">Future Farmers: Technology and Agriculture</a>
+                </h3>
+                <p id="farmers-coming-soon" class="story-card__excerpt">Meet the next generation of African agricultural innovators blending ancestral knowledge with modern technology.</p>
+                <div class="story-card__meta">
+                  <span>6 min read</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Coming soon</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audio Highlights -->
+    <section class="section audio-highlights" aria-labelledby="audio-heading">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="audio-heading" class="section__title">Audio Highlights</h2>
+          <p class="section__subtitle">Listen to the featured Ubuntu talk — the same audio from our video story, with a full transcript.</p>
+        </header>
+
+        <article class="media-card fade-in" aria-labelledby="audio-card-title">
+          <figure class="media-card__thumbnail">
+            <img src="assets/images/video-preview.jpg" alt="" width="960" height="540" loading="lazy">
+            <figcaption class="sr-only">Thumbnail for the Ubuntu talk audio episode</figcaption>
+          </figure>
+          <div class="media-card__info">
+            <h3 id="audio-card-title" class="media-card__title">Ubuntu: I Am Because We Are</h3>
+            <p class="media-card__description">Listen to the full talk on community, ants, palm oil, and the meaning of Ubuntu — sourced from our featured video.</p>
+            <figure class="media-player">
+              <audio controls preload="metadata" aria-labelledby="audio-card-title" aria-describedby="audio-transcript-link">
+                <source src="assets/audio/ubuntu-dialogues.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+              <figcaption id="audio-transcript-link" class="media-player__caption">
+                Audio from the featured Ubuntu talk.
+                <a href="assets/transcripts/ubuntu-transcript.txt">Download the transcript (TXT)</a>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Video Highlights -->
+    <section class="section video-highlights" aria-labelledby="video-heading">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="video-heading" class="section__title">Video Highlights</h2>
+          <p class="section__subtitle">Watch talks with captions and full transcripts — starting with our featured Ubuntu story.</p>
+        </header>
+
+        <article class="video-card fade-in">
+          <figure class="video-card__figure">
+            <a href="https://www.youtube.com/watch?v=vBUy7XmbB7M" class="video-card__preview" target="_blank" rel="noopener noreferrer">
+              <img src="assets/images/video-preview.jpg" alt="" width="960" height="540" loading="lazy">
+              <span class="video-card__play-badge" aria-hidden="true">Talk &middot; 9 min &middot; YouTube</span>
+            </a>
+            <figcaption>
+              Ubuntu talk preview — <a href="https://www.youtube.com/watch?v=vBUy7XmbB7M" target="_blank" rel="noopener noreferrer">watch on YouTube<span class="sr-only"> (opens in new tab)</span></a>
+            </figcaption>
+          </figure>
+          <div class="video-card__body">
+            <span class="tag tag--accent">Featured</span>
+            <h3 class="media-card__title">
+              <a href="story/ubuntu.html">Ubuntu: Community Beyond Borders</a>
+            </h3>
+            <p class="media-card__description">
+              A speaker from Nigeria shares how childhood lessons — making palm oil, watching ants carry palm nut shafts overnight — revealed Ubuntu: I am because we are. Featuring stories of shared oranges, Danish trust, and Nelson Mandela's message of reconciliation.
+            </p>
+            <div class="hero__actions">
+              <a href="https://www.youtube.com/watch?v=vBUy7XmbB7M" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              <a href="story/ubuntu.html" class="btn btn--outline">Read Story &amp; Transcript</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section mission" aria-labelledby="mission-heading">
+      <div class="container mission__inner fade-in">
+        <div>
+          <h2 id="mission-heading" class="mission__title">Our Mission</h2>
+          <p class="mission__text">
+            StoryCast amplifies African narratives through multimedia storytelling that everyone can experience. Our featured story follows a Nigerian speaker from palm oil lessons and marching ants to Ubuntu — I am because we are — with audio, video, and transcripts on every page.
+          </p>
+          <a href="about.html" class="btn btn--accent mt-4">Learn About StoryCast</a>
+        </div>
+        <dl class="mission__stats">
+          <div class="mission__stat">
+            <dt class="mission__stat-number">50+</dt>
+            <dd class="mission__stat-label">Stories Published</dd>
+          </div>
+          <div class="mission__stat">
+            <dt class="mission__stat-number">12</dt>
+            <dd class="mission__stat-label">African Countries</dd>
+          </div>
+          <div class="mission__stat">
+            <dt class="mission__stat-number">100%</dt>
+            <dd class="mission__stat-label">Accessible Media</dd>
+          </div>
+          <div class="mission__stat">
+            <dt class="mission__stat-number">WCAG AA</dt>
+            <dd class="mission__stat-label">Compliance Standard</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <p class="site-footer__logo"><span class="logo-wordmark logo-wordmark--on-dark"><span class="logo-wordmark__story">Story</span><span class="logo-wordmark__cast">Cast</span></span></p>
+          <p class="site-footer__tagline">Voices of Africa — accessible multimedia storytelling celebrating African narratives, culture, and innovation.</p>
+        </div>
+        <nav aria-labelledby="footer-quick-links">
+          <h2 id="footer-quick-links" class="site-footer__heading">Quick Links</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story/ubuntu.html">Featured Story</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#feedback">Feedback</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-accessibility">
+          <h2 id="footer-accessibility" class="site-footer__heading">Accessibility</h2>
+          <ul class="site-footer__links">
+            <li><a href="about.html#accessibility">Accessibility Features</a></li>
+            <li><a href="assets/transcripts/ubuntu-transcript.txt">Download Transcripts</a></li>
+            <li><a href="about.html#feedback">Report an Issue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <time datetime="2026">2026</time> StoryCast: Voices of Africa. All rights reserved.</p>
+        <p class="site-footer__accessibility">We are committed to WCAG 2.1 AA accessibility standards. <a href="about.html#accessibility">Read our accessibility statement</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

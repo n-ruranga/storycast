@@ -1,0 +1,53 @@
+@use '../abstracts/colors' as *;
+@use '../abstracts/spacing' as *;
+@use '../abstracts/breakpoints' as *;
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba($color-background, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba($color-text, 0.08);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding-block: $space-3;
+
+  @include respond-to(md) {
+    padding-block: $space-4;
+  }
+}
+
+.site-header__logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: $color-text;
+
+  &:hover .logo-wordmark__story {
+    color: darken($color-primary, 8%);
+  }
+
+  &:hover .logo-wordmark__cast {
+    color: darken($color-accent, 8%);
+  }
+}
+
+.site-header__logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.site-header__logo-tagline {
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: $color-text-muted;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

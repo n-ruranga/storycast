@@ -1,0 +1,31 @@
+// StoryCast: Voices of Africa — Main Stylesheet
+// Architecture: ITCSS-inspired Sass modules with cascade layers
+
+@use 'sass:meta';
+
+// Establish cascade layer order (lowest → highest specificity)
+@layer base, layout, components, utilities;
+
+@layer base {
+  @include meta.load-css('base/reset');
+  @include meta.load-css('base/global');
+}
+
+@layer utilities {
+  @include meta.load-css('base/utilities');
+}
+
+@layer layout {
+  @include meta.load-css('layout/header');
+  @include meta.load-css('layout/footer');
+  @include meta.load-css('layout/navigation');
+  @include meta.load-css('layout/grid');
+}
+
+@layer components {
+  @include meta.load-css('components/buttons');
+  @include meta.load-css('components/cards');
+  @include meta.load-css('components/media-player');
+  @include meta.load-css('components/transcript');
+  @include meta.load-css('components/forms');
+}

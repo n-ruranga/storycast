@@ -1,0 +1,60 @@
+@use '../abstracts/colors' as *;
+@use '../abstracts/spacing' as *;
+@use '../abstracts/typography' as *;
+
+.transcript {
+  background-color: $color-surface;
+  border-radius: 12px;
+  padding: $space-5;
+  margin-block: $space-5;
+}
+
+.transcript__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  margin-bottom: $space-4;
+  padding-bottom: $space-3;
+  border-bottom: 1px solid rgba($color-text, 0.1);
+}
+
+.transcript__title {
+  margin-bottom: 0;
+}
+
+.transcript__note {
+  font-size: $font-size-small;
+  color: $color-text-muted;
+}
+
+.transcript__content {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: $space-2;
+  line-height: $line-height-loose;
+  font-size: $font-size-small;
+
+  p {
+    margin-bottom: $space-3;
+  }
+
+  .speaker {
+    font-weight: $font-weight-semibold;
+    color: $color-primary;
+    display: block;
+    margin-top: $space-3;
+  }
+
+  .timestamp {
+    font-size: 0.75rem;
+    color: $color-text-muted;
+    margin-right: $space-2;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.transcript__download {
+  margin-top: $space-3;
+}

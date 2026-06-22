@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="About StoryCast — our mission, accessibility features, storytelling process, and feedback form.">
+  <title>About StoryCast — Making Storytelling Accessible to Everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-grid">
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-header__logo" aria-label="StoryCast: Voices of Africa — Home">
+        <span class="site-header__logo-text">
+          <span class="logo-wordmark"><span class="logo-wordmark__story">Story</span><span class="logo-wordmark__cast">Cast</span></span>
+          <span class="site-header__logo-tagline">Voices of Africa</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <div class="site-nav__overlay" aria-hidden="true"></div>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <button class="site-nav__close" type="button" aria-label="Close navigation menu">&times;</button>
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="story/ubuntu.html" class="site-nav__link">Stories</a></li>
+          <li><a href="about.html" class="site-nav__link is-active" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="about-hero fade-in" aria-labelledby="about-hero-heading">
+      <div class="container">
+        <h1 id="about-hero-heading">About StoryCast</h1>
+        <p class="about-hero__subtitle">Making storytelling accessible to everyone.</p>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="about-section" aria-labelledby="mission-heading">
+      <div class="container">
+        <header class="section__header section__header--center">
+          <h2 id="mission-heading" class="section__title">Our Mission</h2>
+        </header>
+        <div class="fade-in" style="max-width: 72ch; margin-inline: auto;">
+          <p>
+            StoryCast: Voices of Africa is a multimedia storytelling platform dedicated to amplifying African narratives through video, audio, and written content. We believe that stories are among the most powerful tools for building understanding across cultures — but only when everyone can access them.
+          </p>
+          <p>
+            Our editorial team works with communities, historians, activists, and artists across the continent to document stories that matter. From philosophy and cultural preservation to innovation and social change, we publish content that reflects the diversity and richness of African experience.
+          </p>
+          <p>
+            Accessibility is not an afterthought at StoryCast — it is foundational to our mission. Every story we publish includes captions, transcripts, semantic markup, and responsive design tested against WCAG 2.1 AA standards. We are building a platform where a deaf student, a blind listener, or a mobile user on a slow connection can experience the same story with equal dignity.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessibility Features -->
+    <section id="accessibility" class="about-section about-section--alt" aria-labelledby="accessibility-heading">
+      <div class="container">
+        <header class="section__header section__header--center">
+          <h2 id="accessibility-heading" class="section__title">Accessibility Features</h2>
+          <p class="section__subtitle">Built for everyone, tested against WCAG 2.1 AA standards.</p>
+        </header>
+
+        <div class="grid grid--3 fade-in">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#128172;</div>
+            <h3 class="feature-card__title">Captions</h3>
+            <p class="feature-card__text">Video stories use native HTML5 <code>&lt;video&gt;</code> with WebVTT <code>&lt;track&gt;</code> captions. Audio includes transcripts in <code>&lt;figcaption&gt;</code> elements.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#128221;</div>
+            <h3 class="feature-card__title">Transcripts</h3>
+            <p class="feature-card__text">Full text transcripts accompany every audio and video story, available inline and as downloadable files for screen readers and offline reading.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#9000;</div>
+            <h3 class="feature-card__title">Keyboard Navigation</h3>
+            <p class="feature-card__text">Every interactive element is reachable via keyboard with visible focus indicators. No mouse required to navigate the full site.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#128266;</div>
+            <h3 class="feature-card__title">Screen Reader Support</h3>
+            <p class="feature-card__text">Semantic HTML, ARIA landmarks, and descriptive alt text ensure compatibility with NVDA, JAWS, VoiceOver, and other assistive technologies.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#128241;</div>
+            <h3 class="feature-card__title">Responsive Design</h3>
+            <p class="feature-card__text">Mobile-first layouts adapt from 320px to 1440px+ using CSS Grid, Flexbox, and container queries for optimal reading on any device.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">&#9679;</div>
+            <h3 class="feature-card__title">High Contrast</h3>
+            <p class="feature-card__text">Text and background colours meet a minimum 4.5:1 contrast ratio. Focus states use high-visibility accent colours for clear wayfinding.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Process -->
+    <section class="about-section" aria-labelledby="process-heading">
+      <div class="container">
+        <header class="section__header section__header--center">
+          <h2 id="process-heading" class="section__title">Our Process</h2>
+          <p class="section__subtitle">How we research, tell, and share stories responsibly.</p>
+        </header>
+
+        <div class="grid grid--2 fade-in" style="max-width: 900px; margin-inline: auto;">
+          <article class="process-step">
+            <p class="process-step__number">Step 01</p>
+            <h3 class="process-step__title">Research</h3>
+            <p class="process-step__text">We begin with community consultation and archival research, working with local historians and subject-matter experts to ensure accuracy and cultural sensitivity.</p>
+          </article>
+
+          <article class="process-step">
+            <p class="process-step__number">Step 02</p>
+            <h3 class="process-step__title">Storytelling</h3>
+            <p class="process-step__text">Our editorial team crafts narratives in multiple formats — video documentaries, audio episodes, and long-form written articles — honouring the voice of the community.</p>
+          </article>
+
+          <article class="process-step">
+            <p class="process-step__number">Step 03</p>
+            <h3 class="process-step__title">Accessibility</h3>
+            <p class="process-step__text">Before publication, every story passes accessibility review: captions are verified, transcripts are proofread, and the page is tested with keyboard navigation and screen readers.</p>
+          </article>
+
+          <article class="process-step">
+            <p class="process-step__number">Step 04</p>
+            <h3 class="process-step__title">Community Impact</h3>
+            <p class="process-step__text">Stories are shared back with the communities they represent. We measure impact through engagement, feedback, and partnerships with educational institutions across Africa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback Form -->
+    <section id="feedback" class="about-section about-section--alt" aria-labelledby="feedback-heading">
+      <div class="container">
+        <header class="section__header section__header--center">
+          <h2 id="feedback-heading" class="section__title">Share Your Feedback</h2>
+          <p class="section__subtitle">Help us improve accessibility and storytelling. All fields marked with an asterisk are required.</p>
+        </header>
+
+        <form class="feedback-form fade-in" id="feedback-form" novalidate aria-describedby="form-instructions">
+          <p id="form-instructions" class="form-hint text-center mb-4">We review every submission and respond within five business days.</p>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1">
+            Thank you for your feedback! We have received your message and will respond shortly.
+          </div>
+
+          <div class="form-group">
+            <label for="name" class="form-label">
+              Name <span class="form-label__required" aria-hidden="true">*</span>
+            </label>
+            <input type="text" id="name" name="name" class="form-input" required autocomplete="name" aria-required="true" aria-describedby="name-error">
+            <span id="name-error" class="form-error" role="alert">Please enter your name.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">
+              Email <span class="form-label__required" aria-hidden="true">*</span>
+            </label>
+            <input type="email" id="email" name="email" class="form-input" required autocomplete="email" aria-required="true" aria-describedby="email-error email-hint">
+            <span id="email-hint" class="form-hint">We will only use your email to respond to this message.</span>
+            <span id="email-error" class="form-error" role="alert">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">
+              Message <span class="form-label__required" aria-hidden="true">*</span>
+            </label>
+            <textarea id="message" name="message" class="form-textarea" required aria-required="true" aria-describedby="message-error message-hint" minlength="10"></textarea>
+            <span id="message-hint" class="form-hint">Minimum 10 characters. Tell us about accessibility issues, story suggestions, or general feedback.</span>
+            <span id="message-error" class="form-error" role="alert">Please enter a message of at least 10 characters.</span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Send Feedback</button>
+            <button type="reset" class="btn btn--outline">Clear Form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <p class="site-footer__logo"><span class="logo-wordmark logo-wordmark--on-dark"><span class="logo-wordmark__story">Story</span><span class="logo-wordmark__cast">Cast</span></span></p>
+          <p class="site-footer__tagline">Voices of Africa — accessible multimedia storytelling celebrating African narratives, culture, and innovation.</p>
+        </div>
+        <nav aria-labelledby="footer-quick-links">
+          <h2 id="footer-quick-links" class="site-footer__heading">Quick Links</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story/ubuntu.html">Featured Story</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#feedback">Feedback</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-accessibility">
+          <h2 id="footer-accessibility" class="site-footer__heading">Accessibility</h2>
+          <ul class="site-footer__links">
+            <li><a href="about.html#accessibility">Accessibility Features</a></li>
+            <li><a href="assets/transcripts/ubuntu-transcript.txt">Download Transcripts</a></li>
+            <li><a href="about.html#feedback">Report an Issue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; <time datetime="2026">2026</time> StoryCast: Voices of Africa. All rights reserved.</p>
+        <p class="site-footer__accessibility">We are committed to WCAG 2.1 AA accessibility standards. <a href="about.html#accessibility">Read our accessibility statement</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

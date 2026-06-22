@@ -1,0 +1,116 @@
+@use '../abstracts/colors' as *;
+@use '../abstracts/spacing' as *;
+@use '../abstracts/typography' as *;
+
+.feedback-form {
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.form-group {
+  margin-bottom: $space-4;
+}
+
+.form-label {
+  display: block;
+  font-weight: $font-weight-medium;
+  margin-bottom: $space-2;
+  color: $color-text;
+}
+
+.form-label__required {
+  color: darken($color-accent, 20%);
+  margin-left: $space-1;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: $space-2 $space-3;
+  border: 2px solid rgba($color-text, 0.15);
+  border-radius: 6px;
+  background-color: $color-background;
+  color: $color-text;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:focus {
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px rgba($color-primary, 0.15);
+    outline: none;
+  }
+
+  &.is-invalid {
+    border-color: #c62828;
+  }
+
+  &.is-valid {
+    border-color: $color-success;
+  }
+}
+
+.form-textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form-hint {
+  font-size: $font-size-small;
+  color: $color-text-muted;
+  margin-top: $space-1;
+}
+
+.form-error {
+  display: none;
+  font-size: $font-size-small;
+  color: #c62828;
+  margin-top: $space-1;
+
+  &.is-visible {
+    display: block;
+  }
+}
+
+.form-success {
+  display: none;
+  padding: $space-4;
+  background-color: rgba($color-success, 0.1);
+  color: $color-success;
+  border-radius: 8px;
+  margin-bottom: $space-4;
+  font-weight: $font-weight-medium;
+
+  &.is-visible {
+    display: block;
+  }
+}
+
+.form-actions {
+  display: flex;
+  gap: $space-3;
+  flex-wrap: wrap;
+}
+
+.about-hero {
+  background-color: $color-surface;
+  padding-block: $space-7;
+  text-align: center;
+}
+
+.about-hero__title {
+  margin-bottom: $space-3;
+}
+
+.about-hero__subtitle {
+  font-size: 1.25rem;
+  color: $color-text-muted;
+  max-width: 50ch;
+  margin-inline: auto;
+}
+
+.about-section {
+  padding-block: $space-6;
+}
+
+.about-section--alt {
+  background-color: $color-surface;
+}
